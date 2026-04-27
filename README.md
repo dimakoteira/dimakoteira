@@ -3,8 +3,6 @@
 <h1 align="center">Hi 👋, I'm Dima Koteira</h1>
 <h3 align="center">A passionate and aspiring software/backend developer</h3>
 
-- 🔭 I’m currently working on [bank management system](https://github.com/dimakoteira/bankSystem1.git)
-
 - 🌱 I’m currently learning **WinForms, C#, .NET framework, desktop app**
 
 - 👯 I’m looking to collaborate on **Backend development initiatives**
