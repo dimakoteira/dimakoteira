@@ -3,17 +3,13 @@
 <h1 align="center">Hi 👋, I'm Dima Koteira</h1>
 <h3 align="center">A passionate and aspiring software/backend developer</h3>
 
-- 🌱 I’m currently learning **WinForms, C#, .NET framework, desktop app**
+- 🌱 I’m currently learning **WinForms, C#, .NET core, desktop app**
 
 - 👯 I’m looking to collaborate on **Backend development initiatives**
 
-- 🤝 I’m looking for help with **learning C# .NET**
-
-- 💬 Ask me about **OOP, C++, memory management, C#**
+- 💬 experience in **OOP, C++, memory management, C#**
 
 - 📫 How to reach me **dimakoteira4@gmail.com**
-
-- ⚡ Fun fact **aspiring learner, and passionate about everything new**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
